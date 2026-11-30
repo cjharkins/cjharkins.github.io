@@ -32,7 +32,8 @@
       <tbody>
         <tr><td>Random device ID and player ID</td><td>Created by the game when you install it, so your progress can be saved to your game account without you signing up. They aren't linked to your name or to your phone's hardware identifiers.</td></tr>
         <tr><td>Game progress</td><td>Coins, items, decks, missions, rewards, stats and settings, backed up to our server so you don't lose them and can move them to a new device.</td></tr>
-        <tr><td>Email address and password (optional)</td><td>Only if you create an account, so you can log in on another device. Passwords are stored hashed by our server software; we can't read them.</td></tr>
+        <tr><td>Email address and password (optional)</td><td>Only if you create an account, so you can log in on another device. Passwords are stored hashed by our server software; we can't read them. We email you a one-time code to confirm your address and, if you ask, to reset your password. We never send marketing email.</td></tr>
+        <tr><td>Sign in with Apple (optional)</td><td>If you sign in with Apple, Apple gives us an ID for you that only works with this game, and the email address you choose to share (which can be an Apple relay address that hides your real one). We also keep a token from Apple so we can tell Apple to disconnect the game from your Apple ID when you delete your account.</td></tr>
         <tr><td>Display name (optional)</td><td>Shown to other players in online games.</td></tr>
         <tr><td>Online game data</td><td>The moves you make in an online game are sent to the other players in that game.</td></tr>
         <tr><td>Purchase records</td><td>When you buy Remove Ads or a coin pack, we receive Apple's signed record of the purchase (product, transaction ID, dates, and Sandbox or Production). We check it with Apple and keep it on your account so the purchase follows you to new devices. We never receive your payment details: Apple handles all payments.</td></tr>
@@ -57,7 +58,8 @@
     <h2>Where your data is stored and who can see it</h2>
     <ul>
       <li>Your game account and progress are stored on our game server, hosted by Amazon Web Services in the United States.</li>
-      <li>Apple processes payments and sends us the purchase records described above.</li>
+      <li>Apple processes payments and sends us the purchase records described above, and handles Sign in with Apple if you use it.</li>
+      <li>Confirmation and password-reset emails are sent through Amazon Web Services' email service (Amazon SES), from no-reply@garbagecardgame.com.</li>
       <li>Google processes ad data as described above.</li>
       <li>Other players see your display name and your moves in online games you join.</li>
     </ul>
@@ -72,7 +74,7 @@
   <section class="card">
     <h2>Your choices and rights</h2>
     <ul>
-      <li><strong>Delete your data:</strong> in the game, go to Settings → Account → Delete account and data. This deletes your account from our server and erases the game's data on your device. You can also email us to ask.</li>
+      <li><strong>Delete your data:</strong> in the game, go to Settings → Account → Delete account and data. This deletes your account from our server and erases the game's data on your device. If you signed in with Apple, we also tell Apple to disconnect the game from your Apple ID. You can also email us to ask.</li>
       <li><strong>Access or correct your data:</strong> email us and we'll help.</li>
       <li><strong>Ads:</strong> manage tracking in iOS Settings, and your ad consent choices in the game.</li>
     </ul>
