@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["BH3DL4846Y.com.cjharkins.garbage"],
+        "components": [
+          { "/": "/join/*", "comment": "Multiplayer invites: /join/?code=XXXX" },
+          { "/": "/join", "comment": "Same, without the slash" }
+        ]
+      }
+    ]
+  }
+}
