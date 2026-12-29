@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>You're invited to Garbage</title>
-<meta name="description" content="Pull up a chair! A friend saved you a seat at their game of Garbage, the relaxed card game.">
+<title>You're invited to Junkyard Journey</title>
+<meta name="description" content="Pull up a chair! A friend saved you a seat at their game of Junkyard Journey, the Garbage card game with a twist.">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Garbage: The Card Game">
-<meta property="og:title" content="You're invited to a game of Garbage!">
+<meta property="og:site_name" content="Junkyard Journey">
+<meta property="og:title" content="You're invited to a game of Junkyard Journey!">
 <meta property="og:description" content="A friend saved you a seat. Tap to join their lobby.">
 <meta property="og:image" content="https://garbagecardgame.com/join/invite.png">
 <meta property="og:image:width" content="1200">
@@ -56,23 +56,23 @@
 </head>
 <body>
 <main>
-  <img class="banner" src="/join/invite.png" width="1200" height="630" alt="Garbage multiplayer">
+  <img class="banner" src="/join/invite.png" width="1200" height="630" alt="Junkyard Journey multiplayer">
   <h1>You're invited!</h1>
-  <p>A friend saved you a seat at their game of Garbage.</p>
+  <p>A friend saved you a seat at their game of Junkyard Journey.</p>
   <div class="code-card" id="code-card">
     <div class="code-label">Lobby code</div>
     <div class="code" id="code">&mdash;</div>
     <button class="copy" id="copy" type="button">Copy code</button>
   </div>
-  <a class="store" href="https://apps.apple.com/app/id6840967676">Get Garbage on the App Store</a>
+  <a class="store" href="https://apps.apple.com/app/id6840967676">Get Junkyard Journey on the App Store</a>
   <ol>
-    <li>Install Garbage (it's free).</li>
+    <li>Install Junkyard Journey (it's free).</li>
     <li>Tap this invite link again to jump straight into the lobby,</li>
     <li>or open <strong>Multiplayer</strong> and enter the code above.</li>
   </ol>
 </main>
 <script>
-  // The link is /join/?code=XXXX. With Garbage installed, iOS opens the app
+  // The link is /join/?code=XXXX. With the app installed, iOS opens the app
   // instead of this page; this page is for friends who don't have it yet.
   (function () {
     var raw = new URLSearchParams(location.search).get("code") || "";
@@ -82,7 +82,7 @@
       return;
     }
     document.getElementById("code").textContent = code;
-    document.title = "Join lobby " + code + " in Garbage";
+    document.title = "Join lobby " + code + " in Junkyard Journey";
     var btn = document.getElementById("copy");
     btn.addEventListener("click", function () {
       if (navigator.clipboard) {
